@@ -2,7 +2,7 @@
 
 > **Folded and archived.** This repository has been folded into [HeywoodGeblomi/dcl-agent-memory-gate](https://github.com/HeywoodGeblomi/dcl-agent-memory-gate), which is now the front door for this work. This repository is archived (read-only) and kept as the record; nothing in it was deleted or changed apart from this note.
 
-Heywood Geblomi (Walter Howard)
+Heywood Geblomi
 
 This is a review copy of a toy agent-memory gate evaluation. The original private pin, [HeywoodGeblomi/dcl-agent-memory-gate](https://github.com/HeywoodGeblomi/dcl-agent-memory-gate), was left unchanged.
 
